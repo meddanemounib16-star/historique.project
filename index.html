@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أرشيف التاريخ | رحلة عبر الزمن</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Tajawal', sans-serif; overflow-x: hidden; }
+        .font-amiri { font-family: 'Amiri', serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(28,25,23,1)), url('https://images.unsplash.com/photo-1599707367072-cd6adb2bc3b5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover; background-position: center;
+        }
+        .animate-fade-in { animation: fadeIn 1.5s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-stone-100 text-stone-900">
+<!-- navbar -->
+    <nav class="absolute w-full z-50 flex justify-between items-center p-6 text-white">
+        <div class="text-3xl font-amiri tracking-wider text-amber-400">أرشيف التاريخ</div>
+        <ul class="flex space-x-reverse space-x-8 text-sm font-medium bg-stone-900/50 px-6 py-2 rounded-full backdrop-blur-sm">
+            <li><a href="index.html" class="hover:text-amber-400 transition border-b-2 border-amber-400 pb-1">الرئيسية</a></li>
+            <li><a href="osmane.html" class="hover:text-amber-400 transition">الدولة العثمانية</a></li>
+            <li><a href="ww2.html" class="hover:text-amber-400 transition">الحرب العالمية</a></li>
+        </ul>
+    </nav>
+<!-- herosection  -->
+    <section class="hero-bg h-screen flex items-center justify-center text-center text-white px-4 relative">
+        <div class="max-w-5xl animate-fade-in">
+            <span class="text-amber-400 font-bold uppercase tracking-widest mb-2 block">بوابتك الرقمية إلى الماضي</span>
+            <h1 class="font-amiri text-6xl md:text-8xl mb-6 leading-tight">اكتشف حكايات من غبار الزمن</h1>
+            <p class="text-xl md:text-3xl mb-12 text-stone-300 leading-relaxed max-w-3xl mx-auto">
+                سافر عبر العصور، واستكشف صعود الإمبراطوريات العظمى وصراعات القرن العشرين التي غيرت وجه البشرية.
+            </p>
+            <a href="#explore" class="bg-amber-600 hover:bg-amber-700 text-stone-950 font-bold px-12 py-5 rounded-full transition duration-300 text-xl shadow-2xl transform hover:scale-105 inline-block">
+                ابدأ الرحلة التاريخية
+            </a>
+        </div>
+        <a href="#explore" class="absolute bottom-10 animate-bounce text-amber-400">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </a>
+    </section>
+<!-- section classes -->
+    <section id="explore" class="py-24 bg-stone-50 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-amiri text-5xl text-stone-950 mb-4">محطات تاريخية كبرى</h2>
+                <p class="text-xl text-stone-600 max-w-2xl mx-auto">اختر حقبة زمنية لتبدأ رحلة الاستكشاف المفصلة.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform transition hover:-translate-y-2 duration-300 border border-stone-200">
+                    <img src="https://tipyan.com/wp-content/uploads/2015/08/%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D8%B9%D8%AB%D9%85%D8%A7%D9%86%D9%8A-390x220.jpg" alt="شعار عثماني" class="h-64 w-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-8">
+                        <h3 class="font-amiri text-3xl text-amber-900 mb-3">الدولة العثمانية: من التأسيس إلى "الرجل المريض"</h3>
+                        <p class="text-stone-600 mb-6 text-lg leading-relaxed">استكشف قصة صعود إمبراطورية سيطرت على ثلاث قارات لقرون، وكيف بدأت مرحلة الضعف التي أدت لسقوطها.</p>
+                        <a href="osmane.html" class="text-amber-700 font-bold hover:text-amber-800 transition text-lg flex items-center gap-2">اقرأ القصة كاملة <span>←</span></a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden group transform transition hover:-translate-y-2 duration-300 border border-stone-200">
+                    <img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/A92E/production/_115801334_ff2cb400-19e5-495a-a7e0-526cd3b9f9ed.jpg.webp" alt="طائرة من الحرب العالمية" class="h-64 w-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-8">
+                        <h3 class="font-amiri text-3xl text-slate-900 mb-3">الحرب العالمية الثانية: الصراع الذي غير العالم</h3>
+                        <p class="text-stone-600 mb-6 text-lg leading-relaxed">نظرة عامة على أكبر صراع مسلح في التاريخ، وأطرافه، والتحولات الجذرية التي أعقبته.</p>
+                        <a href="ww2.html" class="text-slate-700 font-bold hover:text-slate-900 transition text-lg flex items-center gap-2">شاهد تفاصيل الصراع <span>←</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- historique discription -->
+    <section class="py-20 bg-stone-900 text-stone-300 px-6 border-y border-stone-800">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-amiri text-4xl text-white mb-6">لماذا نقرأ التاريخ؟</h2>
+            <p class="text-lg leading-loose mb-8 text-stone-400">
+                التاريخ ليس مجرد سرد للأحداث الماضية، بل هو مرآة الحاضر ومفتاح المستقبل. من خلال فهم تجارب الأمم السابقة، نتعلم الدروس، ونتجنب الأخطاء، ونبني وعياً أعمق بالهوية والثقافة الإنسانية. في "أرشيف التاريخ"، نسعى لتقديم هذه المعرفة بأسلوب مبسط وجذاب.
+            </p>
+            <div class="flex justify-center gap-12 text-amber-400 font-amiri text-2xl">
+                <span>✓ دروس الماضي</span>
+                <span>✓ فهم الحاضر</span>
+                <span>✓ بناء المستقبل</span>
+            </div>
+        </div>
+    </section>
+<!-- footer -->
+    <footer class="bg-stone-950 text-stone-400 py-16 px-6 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 text-center md:text-right">
+            <div>
+                <h4 class="text-2xl font-amiri text-white mb-4">أرشيف التاريخ</h4>
+                <p class="text-sm">منصة رقمية مخصصة لاستكشاف وتوثيق المحطات الكبرى في التاريخ البشري بأسلوب عصري.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold text-white mb-4">روابط سريعة</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-amber-400 transition">الرئيسية</a></li>
+                    <li><a href="osmane.html" class="hover:text-amber-400 transition">الدولة العثمانية</a></li>
+                    <li><a href="ww2.html" class="hover:text-amber-400 transition">الحرب العالمية</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold text-white mb-4">تواصل معنا (وهمي)</h4>
+                <p class="text-sm mb-4">تابعنا للحصول على تحديثات تاريخية يومية.</p>
+                <div class="flex justify-center md:justify-start gap-4">
+                    <a href="#" class="hover:text-amber-400 transition">[FB]</a>
+                    <a href="#" class="hover:text-amber-400 transition">[TW]</a>
+                    <a href="#" class="hover:text-amber-400 transition">[IG]</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-stone-800 text-center text-xs">
+            &copy; 2023 أرشيف التاريخ. جميع الحقوق محفوظة. تم التصميم بحب للتاريخ.
+        </div>
+    </footer>
+
+</body>
+</html>
